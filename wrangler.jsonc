@@ -1,0 +1,9 @@
+{
+  "name": "weather-for-mct",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // UTC. Türkiye 07:50 ve 12:30; beşer dakika sonrakiler yedek, aynı gün ikinci kez göndermez.
+  "triggers": { "crons": ["50 4 * * *", "55 4 * * *", "30 9 * * *", "35 9 * * *"] },
+  "kv_namespaces": [{ "binding": "HAVA_KAYIT", "id": "1938dc0bbfaf49b097ada86ccfb1e953" }]
+}
